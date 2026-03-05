@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name = "Test Suite" parallel= "methods" thread-count ="2">
+
+  <test name = "Test Cases">
+
+    <classes>
+
+     <class name="WebsiteDemo.TryTestingThis"></class>
+
+    <!--   <class name="test.ParamaterizationData"></class>   --> 
+
+    </classes>
+
+  </test> 
+
+</suite>
